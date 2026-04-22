@@ -1,0 +1,1 @@
+export default function Home(){return <div><h1>Nextjs Day 2 Ready Project</h1></div>}

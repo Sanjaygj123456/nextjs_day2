@@ -1,0 +1,1 @@
+export const courses=[{id:1,title:"React"}]

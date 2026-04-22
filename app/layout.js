@@ -1,0 +1,1 @@
+export const metadata={title:"Nextjs Day 2"}; export default function RootLayout({children}){return <html><body>{children}</body></html>}
